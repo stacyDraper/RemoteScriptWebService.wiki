@@ -5,10 +5,19 @@ This project allows users to click on a Custom Action in SharePoint to run Power
 Because this project has so many different facets the installation is a bit of a challenge to do in an automated way.  When you find the documentation lacking we would love to hear your feedback on the issues list.
 
 ## Installation:
-* Web Application
+* [Web Application](WebApplication)
 * SharePoint Lists
 * Content Editor Web Parts
 * PowerShell Remoting
+
+## Usage:
+* Scripts
+* Jobs
+* Hardware
+
+
+
+
 
 
 
